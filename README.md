@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online Library Management System
 #### An interactive web portal for automating various manual processes done by librarian.
 
@@ -186,3 +187,6 @@ This project has saved me and my friends for many times in college.
 ```
 
 -------
+=======
+# online-library-management-system
+>>>>>>> 2d27ac4a320c78bb2f2ea4d3531428a8813a1f69
